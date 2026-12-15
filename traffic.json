@@ -203,6 +203,14 @@
   "2026-12-11": {
    "count": 24,
    "uniques": 11
+  },
+  "2026-12-12": {
+   "count": 19,
+   "uniques": 10
+  },
+  "2026-12-13": {
+   "count": 10,
+   "uniques": 5
   }
  },
  "clones": {
@@ -409,6 +417,14 @@
   "2026-12-11": {
    "count": 38,
    "uniques": 16
+  },
+  "2026-12-12": {
+   "count": 7,
+   "uniques": 7
+  },
+  "2026-12-13": {
+   "count": 41,
+   "uniques": 28
   }
  },
  "downloads": {
@@ -670,6 +686,13 @@
    "v1.3.0/SiliconMetaTrader5_1.3.0_amd64.deb": 4,
    "v1.3.0/siliconmt5.rb": 6,
    "v1.3.0/smt5-1.3.0-linux-x86_64.tar.gz": 3
+  },
+  "2026-12-15": {
+   "v1.3.0/silicon-metatrader5-1.3.0.tar.gz": 84,
+   "v1.3.0/SiliconMetaTrader5_1.3.0_amd64.AppImage": 6,
+   "v1.3.0/SiliconMetaTrader5_1.3.0_amd64.deb": 4,
+   "v1.3.0/siliconmt5.rb": 6,
+   "v1.3.0/smt5-1.3.0-linux-x86_64.tar.gz": 3
   }
  },
  "dockerhub": {
@@ -783,6 +806,9 @@
   },
   "2026-12-13": {
    "bahadirumutiscimen/pysiliconwine": 1784
+  },
+  "2026-12-15": {
+   "bahadirumutiscimen/pysiliconwine": 1785
   }
  },
  "pypi": {
@@ -933,6 +959,10 @@
   "2026-12-13": {
    "total": 15048,
    "month": 1026
+  },
+  "2026-12-15": {
+   "total": 15140,
+   "month": 1055
   }
  }
 }
