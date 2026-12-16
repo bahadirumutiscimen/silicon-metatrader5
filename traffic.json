@@ -211,6 +211,14 @@
   "2026-12-13": {
    "count": 10,
    "uniques": 5
+  },
+  "2026-12-14": {
+   "count": 12,
+   "uniques": 8
+  },
+  "2026-12-15": {
+   "count": 10,
+   "uniques": 10
   }
  },
  "clones": {
@@ -425,6 +433,14 @@
   "2026-12-13": {
    "count": 41,
    "uniques": 28
+  },
+  "2026-12-14": {
+   "count": 14,
+   "uniques": 9
+  },
+  "2026-12-15": {
+   "count": 6,
+   "uniques": 5
   }
  },
  "downloads": {
@@ -695,7 +711,7 @@
    "v1.3.0/smt5-1.3.0-linux-x86_64.tar.gz": 3
   },
   "2026-12-16": {
-   "v1.3.0/silicon-metatrader5-1.3.0.tar.gz": 84,
+   "v1.3.0/silicon-metatrader5-1.3.0.tar.gz": 87,
    "v1.3.0/SiliconMetaTrader5_1.3.0_amd64.AppImage": 6,
    "v1.3.0/SiliconMetaTrader5_1.3.0_amd64.deb": 4,
    "v1.3.0/siliconmt5.rb": 6,
@@ -975,8 +991,8 @@
    "month": 1055
   },
   "2026-12-16": {
-   "total": 15184,
-   "month": 1099
+   "total": 15225,
+   "month": 1140
   }
  }
 }
