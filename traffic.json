@@ -821,6 +821,13 @@
    "v1.3.0/SiliconMetaTrader5_1.3.0_amd64.deb": 6,
    "v1.3.0/siliconmt5.rb": 7,
    "v1.3.0/smt5-1.3.0-linux-x86_64.tar.gz": 4
+  },
+  "2026-12-24": {
+   "v1.3.0/silicon-metatrader5-1.3.0.tar.gz": 107,
+   "v1.3.0/SiliconMetaTrader5_1.3.0_amd64.AppImage": 10,
+   "v1.3.0/SiliconMetaTrader5_1.3.0_amd64.deb": 6,
+   "v1.3.0/siliconmt5.rb": 7,
+   "v1.3.0/smt5-1.3.0-linux-x86_64.tar.gz": 4
   }
  },
  "dockerhub": {
@@ -960,6 +967,9 @@
    "bahadirumutiscimen/pysiliconwine": 1788
   },
   "2026-12-23": {
+   "bahadirumutiscimen/pysiliconwine": 1788
+  },
+  "2026-12-24": {
    "bahadirumutiscimen/pysiliconwine": 1788
   }
  },
@@ -1147,6 +1157,10 @@
   "2026-12-23": {
    "total": 15432,
    "month": 1104
+  },
+  "2026-12-24": {
+   "total": 15450,
+   "month": 1107
   }
  }
 }
