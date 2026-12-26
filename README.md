@@ -1,23 +1,23 @@
 # SiliconMetaTrader5 statistics
 
-Updated 2026-12-25 by the `traffic` workflow (daily). GitHub keeps only 14 days of traffic; this keeps all of it.
+Updated 2026-12-26 by the `traffic` workflow (daily). GitHub keeps only 14 days of traffic; this keeps all of it.
 
 ## Downloads
 
 | Source | Count |
 | :-- | --: |
-| PyPI `siliconmetatrader5` (pip installs, all time) | 15476 |
-| GitHub release files (Homebrew installs, .deb, AppImage, CLI) | 135 |
+| PyPI `siliconmetatrader5` (pip installs, all time) | 15484 |
+| GitHub release files (Homebrew installs, .deb, AppImage, CLI) | 140 |
 | Docker Hub pulls (bahadirumutiscimen/pysiliconwine, 1.x) | 1788 |
-| **Total (README badge)** | **17399** |
+| **Total (README badge)** | **17412** |
 
-PyPI installs in the last 30 days: 1105 (source: pepy.tech).
+PyPI installs in the last 30 days: 1093 (source: pepy.tech).
 
 ## Release files
 
 | Release | Downloads |
 | :-- | --: |
-| v1.3.0 | 135 |
+| v1.3.0 | 140 |
 
 ## Traffic per month
 
@@ -25,6 +25,6 @@ Daily unique visitors are added up per month, so one person visiting on two days
 
 | Month | Views | Daily unique visitors | Clones | Daily unique cloners |
 | :-- | --: | --: | --: | --: |
-| 2026-12 | 392 | 192 | 950 | 368 |
+| 2026-12 | 414 | 203 | 973 | 387 |
 | 2026-11 | 638 | 222 | 685 | 412 |
 | 2026-10 | 101 | 69 | 54 | 43 |
